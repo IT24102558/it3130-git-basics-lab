@@ -9,3 +9,7 @@ This repository demonstrates a basic Git workflow for IT3130.
 
 ## Commands practised
 git init, git status, git add, git diff, git commit, git log, git remote, git push
+
+## What I learned section
+Git basics and git terminal commands.
+familarity with git bash
